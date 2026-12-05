@@ -85,7 +85,7 @@ Give me any word. It becomes the seed for a brand-new maze, my A\* solver cracks
 </p>
 
 <!--MAZE:START-->
-**Now solving:** `daily-2026-12-04` — today's daily maze · A\* explored **260** of 300 cells · shortest path **62** steps
+**Now solving:** `daily-2026-12-05` — today's daily maze · A\* explored **200** of 300 cells · shortest path **64** steps
 <!--MAZE:END-->
 
 <p align="center">
